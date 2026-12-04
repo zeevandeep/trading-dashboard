@@ -122,3 +122,38 @@ NATIONALUM,SELL,1,,261001210050580.0,placed,344.9,2026-10-01T00:39:35.701049
 IPCALAB,BUY,5,9739.0,261001210050581.0,placed,1947.8,2026-10-01T00:39:35.701049
 MOTHERSON,BUY,70,11154.5,261001210050582.0,placed,159.35,2026-10-01T00:39:35.701049
 OFSS,BUY,1,10458.0,261001210050583.0,placed,10458.0,2026-10-01T00:39:35.701049
+AEGISLOG,SELL,1,0.0,261202221287474.0,placed,1338.1,2026-12-03T09:15:00.000000
+AUROPHARMA,SELL,1,0.0,261202221287477.0,placed,1820.8,2026-12-03T09:15:00.000000
+BHARATFORG,SELL,6,0.0,261202221287478.0,placed,1783.5,2026-12-03T09:15:00.000000
+BHEL,SELL,4,0.0,261202221287479.0,placed,444.25,2026-12-03T09:15:00.000000
+FEDERALBNK,SELL,7,0.0,261202221287480.0,placed,355.2,2026-12-03T09:15:00.000000
+GRANULES,SELL,4,0.0,261202221287481.0,placed,830.75,2026-12-03T09:15:00.000000
+HINDCOPPER,SELL,23,0.0,261202221287482.0,placed,403.35,2026-12-03T09:15:00.000000
+IDEA,SELL,885,0.0,261202221287483.0,placed,11.6,2026-12-03T09:15:00.000000
+LAURUSLABS,SELL,1,0.0,261202221287484.0,placed,2558.5,2026-12-03T09:15:00.000000
+MCX,SELL,1,0.0,261202221287485.0,placed,3910.4,2026-12-03T09:15:00.000000
+MOTHERSON,SELL,9,0.0,261202221287487.0,placed,166.65,2026-12-03T09:15:00.000000
+NATIONALUM,SELL,33,0.0,261202221287488.0,placed,303.05,2026-12-03T09:15:00.000000
+GESHIP,BUY,6,0.0,261202221287489.0,rejected: AMO rejected on execution (T+1 cash not settled),1670.5,2026-12-02T19:04:17.728611
+GLAND,BUY,2,0.0,261202221287490.0,rejected: AMO rejected on execution (T+1 cash not settled),3460.3,2026-12-02T19:04:17.728611
+PVRINOX,BUY,6,0.0,261202221287491.0,rejected: AMO rejected on execution (T+1 cash not settled),1678.2,2026-12-02T19:04:17.728611
+SOLARINDS,BUY,1,0.0,,failed: Tick size for this script is 5.00. Kindly enter price in the multiple of tick size for this script,20401.5,2026-12-02T19:04:17.728611
+ZYDUSLIFE,BUY,8,0.0,261202221287492.0,rejected: AMO rejected on execution (T+1 cash not settled),1205.0,2026-12-02T19:04:17.728611
+SOLARINDS,BUY,1,0.0,,failed: Tick size for this script is 5.00. Kindly enter price in the multiple of tick size for this script,20401.5,2026-12-02T19:18:17.693857
+SOLARINDS,BUY,1,0.0,261202221288234.0,rejected: AMO rejected on execution (T+1 cash not settled),20400.0,2026-12-02T19:21:01.217120
+GESHIP,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1659.0,2026-12-03T15:17:54.127643
+GLAND,BUY,2,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,3487.3,2026-12-03T15:17:54.127643
+PVRINOX,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1678.9,2026-12-03T15:17:54.127643
+SOLARINDS,BUY,1,0.0,261203221499978.0,rejected: regular order expired unfilled on Dec 3,20670.0,2026-12-04T09:15:00.000000
+ZYDUSLIFE,BUY,8,0.0,261203221499997.0,rejected: regular order expired unfilled on Dec 3,1201.4,2026-12-04T09:15:00.000000
+GESHIP,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1650.8,2026-12-03T15:31:13.443840
+GLAND,BUY,2,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,3479.3,2026-12-03T15:31:13.443840
+PVRINOX,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1679.4,2026-12-03T15:31:13.443840
+GESHIP,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1655.2,2026-12-03T15:45:30.279073
+GLAND,BUY,2,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,3489.2,2026-12-03T15:45:30.279073
+PVRINOX,BUY,6,0.0,,failed: AMOs can only be placed after trading hours. Try placing a regular order or use [GTT](https://links.zerodha.com/gtt-support) to place long-standing orders.,1673.9,2026-12-03T15:45:30.279073
+GESHIP,BUY,6,0.0,261203221561675.0,placed,1655.2,2026-12-04T09:15:00.000000
+GLAND,BUY,2,0.0,261203221561677.0,placed,3489.2,2026-12-04T09:15:00.000000
+PVRINOX,BUY,6,0.0,261203221561678.0,placed,1673.9,2026-12-04T09:15:00.000000
+SOLARINDS,BUY,1,0.0,261204221284342.0,placed,20140.0,2026-12-05T09:15:00.000000
+ZYDUSLIFE,BUY,8,0.0,261204221284343.0,placed,1193.9,2026-12-05T09:15:00.000000

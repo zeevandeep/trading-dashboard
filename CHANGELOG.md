@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Fix special tick size for SOLARINDS and high-priced stocks (2026-12-02)
+
+#### Changed
+- **`src/trading/execution/kite.py`** — `_nse_tick_size()` now accepts an optional `symbol` arg. Added `_SPECIAL_TICK_SIZES` override map for stocks with exchange-mandated tick sizes not covered by price-band rules (SOLARINDS=5.0, MRF/PAGEIND/BOSCHLTD/HONAUT=1.0). Fixes "Tick size for this script is 5.00" error on SOLARINDS AMO orders.
+
 ### Dashboard: move jdquant.in from Render free tier to DO droplet (2026-11-20)
 
 #### Added

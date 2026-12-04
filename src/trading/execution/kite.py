@@ -338,8 +338,20 @@ def compute_orders(
     return orders
 
 
-def _nse_tick_size(price: float) -> float:
+# Stocks with exchange-mandated special tick sizes (not covered by price-band rules)
+_SPECIAL_TICK_SIZES: dict[str, float] = {
+    "SOLARINDS": 5.0,
+    "MRF": 1.0,
+    "PAGEIND": 1.0,
+    "BOSCHLTD": 1.0,
+    "HONAUT": 1.0,
+}
+
+
+def _nse_tick_size(price: float, symbol: str = "") -> float:
     """Return NSE tick size for a given price level."""
+    if symbol and symbol in _SPECIAL_TICK_SIZES:
+        return _SPECIAL_TICK_SIZES[symbol]
     if price >= 5000:
         return 0.50
     if price >= 1000:
@@ -385,7 +397,7 @@ def place_orders(
         )
 
         ltp = prices.get(order["symbol"], 0)
-        tick = _nse_tick_size(ltp)
+        tick = _nse_tick_size(ltp, symbol=order["symbol"])
         if order["side"] == "BUY":
             raw_price = ltp * (1 + limit_buffer_pct / 100)
             # Round UP to nearest tick for buys (ensures fill)

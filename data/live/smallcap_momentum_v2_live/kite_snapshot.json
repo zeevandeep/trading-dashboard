@@ -1,22 +1,16 @@
 {
-  "date": "2026-09-30",
-  "epoch_start": "2026-09-18",
+  "date": "2026-12-01",
   "source": "kite_holdings_api",
   "holdings": {
-    "ADANIPOWER": {
-      "quantity": 64,
-      "average_price": 211.88,
-      "cost_basis": 13560.2
-    },
     "AEGISLOG": {
-      "quantity": 10,
-      "average_price": 1333,
-      "cost_basis": 13330
+      "quantity": 8,
+      "average_price": 1333.0,
+      "cost_basis": 10664.0
     },
     "AUROPHARMA": {
-      "quantity": 8,
+      "quantity": 6,
       "average_price": 1623.5,
-      "cost_basis": 12988.0
+      "cost_basis": 9741.0
     },
     "BHARATFORG": {
       "quantity": 6,
@@ -24,19 +18,14 @@
       "cost_basis": 12279.3
     },
     "BHEL": {
-      "quantity": 32,
-      "average_price": 395.36,
-      "cost_basis": 12651.55
-    },
-    "CUB": {
-      "quantity": 58,
-      "average_price": 225.7,
-      "cost_basis": 13090.6
+      "quantity": 27,
+      "average_price": 398.73,
+      "cost_basis": 10765.8
     },
     "FEDERALBNK": {
-      "quantity": 38,
-      "average_price": 335.81,
-      "cost_basis": 12760.95
+      "quantity": 35,
+      "average_price": 336.68,
+      "cost_basis": 11783.75
     },
     "GRANULES": {
       "quantity": 16,
@@ -53,15 +42,25 @@
       "average_price": 14.46,
       "cost_basis": 12796.82
     },
+    "IPCALAB": {
+      "quantity": 5,
+      "average_price": 1929.9,
+      "cost_basis": 9649.5
+    },
     "LAURUSLABS": {
-      "quantity": 7,
-      "average_price": 1648.1,
-      "cost_basis": 11536.7
+      "quantity": 5,
+      "average_price": 1721.06,
+      "cost_basis": 8605.3
     },
     "MCX": {
       "quantity": 3,
       "average_price": 2986.17,
       "cost_basis": 8958.5
+    },
+    "MOTHERSON": {
+      "quantity": 70,
+      "average_price": 159.35,
+      "cost_basis": 11154.5
     },
     "NATIONALUM": {
       "quantity": 33,
@@ -70,8 +69,9 @@
     },
     "NAVINFLUOR": {
       "quantity": 1,
-      "average_price": 7340,
-      "cost_basis": 7340
+      "average_price": 7340.0,
+      "cost_basis": 7340.0
     }
-  }
+  },
+  "epoch_start": "2026-09-18"
 }
