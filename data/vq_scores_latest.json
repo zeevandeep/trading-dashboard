@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T21:07:25.885630",
+  "updated_at": "2026-12-08T02:28:53.403871",
   "n_scored": 117,
   "n_universe": 161,
   "top_15": [
     {
       "ticker": "GESHIP",
       "score": 0.8823,
-      "pe": 5.43,
+      "pe": 5.55,
       "roe": 0.2597,
       "de": 4.4,
       "earnings_growth": 1.188
@@ -14,7 +14,7 @@
     {
       "ticker": "NATIONALUM",
       "score": 0.8689,
-      "pe": 7.72,
+      "pe": 7.85,
       "roe": 0.32,
       "de": 0.23,
       "earnings_growth": 0.282
@@ -22,7 +22,7 @@
     {
       "ticker": "OFSS",
       "score": 0.824,
-      "pe": 23.15,
+      "pe": 23.86,
       "roe": 0.4741,
       "de": 0.47,
       "earnings_growth": 0.285
@@ -30,7 +30,7 @@
     {
       "ticker": "IEX",
       "score": 0.796,
-      "pe": 18.86,
+      "pe": 18.63,
       "roe": 0.3861,
       "de": 0.6,
       "earnings_growth": 0.122
@@ -38,7 +38,7 @@
     {
       "ticker": "PETRONET",
       "score": 0.7752,
-      "pe": 11.17,
+      "pe": 10.9,
       "roe": 0.2045,
       "de": 8.73,
       "earnings_growth": 0.513
@@ -46,7 +46,7 @@
     {
       "ticker": "MCX",
       "score": 0.7499,
-      "pe": 70.95,
+      "pe": 70.24,
       "roe": 0.4439,
       "de": 0.18,
       "earnings_growth": 1.302
@@ -54,7 +54,7 @@
     {
       "ticker": "VEDL",
       "score": 0.7455,
-      "pe": 8.34,
+      "pe": 8.63,
       "roe": 0.482,
       "de": 134.12,
       "earnings_growth": 1.039
@@ -62,15 +62,15 @@
     {
       "ticker": "POLYCAB",
       "score": 0.7345,
-      "pe": 35.02,
+      "pe": 34.83,
       "roe": 0.2677,
       "de": 2.05,
       "earnings_growth": 0.425
     },
     {
       "ticker": "INDIAMART",
-      "score": 0.7253,
-      "pe": 18.57,
+      "score": 0.7296,
+      "pe": 18.34,
       "roe": 0.2252,
       "de": 0.87,
       "earnings_growth": 0.098
@@ -78,7 +78,7 @@
     {
       "ticker": "SUPREMEIND",
       "score": 0.724,
-      "pe": 35.37,
+      "pe": 35.52,
       "roe": 0.1866,
       "de": 1.25,
       "earnings_growth": 0.593
@@ -86,7 +86,7 @@
     {
       "ticker": "DEEPAKNTR",
       "score": 0.7115,
-      "pe": 20.5,
+      "pe": 20.72,
       "roe": 0.176,
       "de": 27.03,
       "earnings_growth": 2.348
@@ -94,7 +94,7 @@
     {
       "ticker": "ADANIPOWER",
       "score": 0.7093,
-      "pe": 20.85,
+      "pe": 20.93,
       "roe": 0.2702,
       "de": 80.46,
       "earnings_growth": 1.346
@@ -102,15 +102,15 @@
     {
       "ticker": "GAIL",
       "score": 0.6965,
-      "pe": 10.01,
+      "pe": 10.23,
       "roe": 0.136,
       "de": 24.94,
       "earnings_growth": 1.393
     },
     {
       "ticker": "CDSL",
-      "score": 0.6573,
-      "pe": 59.35,
+      "score": 0.6616,
+      "pe": 58.61,
       "roe": 0.2643,
       "de": 0.08,
       "earnings_growth": 0.24
@@ -118,7 +118,7 @@
     {
       "ticker": "GNFC",
       "score": 0.6558,
-      "pe": 6.19,
+      "pe": 6.18,
       "roe": 0.1171,
       "de": 1.21,
       "earnings_growth": 0.084
