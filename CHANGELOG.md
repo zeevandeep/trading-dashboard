@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Fix Telegram 400: log error body + plain text fallback (2026-12-09)
+
+#### Fixed
+- **`scripts/telegram_summary.py`** — Catch `HTTPError` on Telegram send, log the response body for diagnosis, and retry without `parse_mode` as a fallback. Stops the daily mark job from failing every night due to a Markdown formatting issue.
+
 ### Fix special tick size for SOLARINDS and high-priced stocks (2026-12-02)
 
 #### Changed
