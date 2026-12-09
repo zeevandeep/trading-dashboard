@@ -142,8 +142,20 @@ def send(message):
         "parse_mode": "Markdown",
     }).encode()
     req = urllib.request.Request(url, data=data)
-    urllib.request.urlopen(req)
-    print("Telegram message sent.")
+    try:
+        urllib.request.urlopen(req)
+        print("Telegram message sent.")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        print(f"Telegram send failed: HTTP {e.code} — {body}", file=sys.stderr)
+        # Retry without parse_mode in case of Markdown formatting issue
+        data_plain = urllib.parse.urlencode({
+            "chat_id": chat_id,
+            "text": message,
+        }).encode()
+        req2 = urllib.request.Request(url, data=data_plain)
+        urllib.request.urlopen(req2)
+        print("Telegram message sent (plain text fallback).")
 
 
 if __name__ == "__main__":
