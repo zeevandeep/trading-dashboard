@@ -95,4 +95,8 @@ Trend filter equity has extra columns: `regime,ascent_nav,nifty_10m_ret`
 
 ## Pending Items
 
-- Add `SCREENER_CSRFTOKEN` + `SCREENER_SESSIONID` to GitHub Secrets (for fundamentals refresh)
+None.
+
+## Notes
+
+- `SCREENER_CSRFTOKEN` + `SCREENER_SESSIONID` set in GH Secrets (2026-12-09). These expire periodically — refresh from Screener.in cookies when the `refresh-fundamentals` workflow starts failing.
