@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Fix min-qty=1 bug for expensive stocks in Ascent rebalance (2026-12-09)
+
+#### Fixed
+- **`scripts/monthly_live_rebalance.py`** — Removed `max(1, ...)` from target quantity calculation. Previously forced a minimum of 1 share per target stock, causing stocks like BOSCHLTD (₹56,715) to be bought at 5× the intended position size. Now uses `int(per_stock / price)` — if a stock costs more than the per-position budget, it is skipped.
+
 ### Fix Telegram 400: log error body + plain text fallback (2026-12-09)
 
 #### Fixed

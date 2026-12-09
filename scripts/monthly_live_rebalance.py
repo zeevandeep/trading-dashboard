@@ -414,7 +414,7 @@ def main():
         if symbol not in live_prices or live_prices[symbol] <= 0:
             log.warning(f"No price for {symbol}, skipping")
             continue
-        qty = max(1, int(per_stock / live_prices[symbol]))
+        qty = int(per_stock / live_prices[symbol])
         target_qty[symbol] = qty
 
     # Sells first
