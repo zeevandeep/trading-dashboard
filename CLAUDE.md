@@ -96,4 +96,3 @@ Trend filter equity has extra columns: `regime,ascent_nav,nifty_10m_ret`
 ## Pending Items
 
 - Add `SCREENER_CSRFTOKEN` + `SCREENER_SESSIONID` to GitHub Secrets (for fundamentals refresh)
-- Fix cost_basis = 0.0 for 5 Ascent Dec positions (GESHIP, GLAND, PVRINOX, SOLARINDS, ZYDUSLIFE) — fill prices not captured at order time, need manual update in positions.csv
